@@ -1,0 +1,234 @@
+/* === Tipografía y fondo === */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    margin: 0;
+    padding: 0;
+    color: #333;
+    text-align: center;
+}
+
+/* === Intro / Animaciones iniciales === */
+#intro-container {
+    margin-top: 50px;
+}
+
+.animation {
+    margin-top: 20px;
+    font-size: 24px;
+}
+
+.animation .star {
+    display: inline-block;
+    margin: 0 5px;
+    animation: float 1.5s infinite ease-in-out alternate;
+}
+
+.animation .star:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.animation .star:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-15px); }
+}
+
+/* === Login === */
+#login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+#login-container input {
+    padding: 12px;
+    font-size: 16px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 2px solid #ff6f61;
+    outline: none;
+    transition: 0.3s;
+}
+
+#login-container input:focus {
+    border-color: #ff856f;
+}
+
+#login-container button {
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background: #ff6f61;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#login-container button:hover {
+    background: #ff856f;
+    transform: scale(1.05);
+}
+
+/* === Dashboard === */
+#dashboard-container {
+    padding: 30px;
+}
+/* Barra de progreso */
+#progress-container {
+    width: 80%;
+    max-width: 600px;
+    height: 30px;
+    background: #ffe5e0;
+    border-radius: 20px;
+    margin: 20px auto;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+#diplomaBtn {
+    margin: 15px auto;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #ff6f61;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#diplomaBtn:hover {
+    background: #ff856f;
+    transform: scale(1.05);
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #ff6f61, #ffb347);
+    border-radius: 20px 0 0 20px;
+    text-align: center;
+    line-height: 30px;
+    color: white;
+    font-weight: bold;
+    transition: width 1s ease-in-out;
+}
+#dashboard-container h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#dashboard-container h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* === Tarjetas de grupos === */
+.group-card {
+    display: inline-block;
+    width: 180px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.group-card img {
+    width: 150px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.group-card button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 12px;
+    background: #ff6f61;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.group-card button:hover {
+    background: #ff856f;
+    transform: scale(1.1) translateY(-2px);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.group-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 10px 10px 20px rgba(0,0,0,0.3);
+}
+
+/* === Gradientes por grupo === */
+.group-card.straykids {
+    background: linear-gradient(145deg, #fff0f5, #ffd6e0); /* rosa suave */
+}
+
+.group-card.bts {
+    background: linear-gradient(145deg, #e0f7ff, #b0e0ff); /* azul cielo */
+}
+
+.group-card.blackpink {
+    background: linear-gradient(145deg, #ffe5f0, #ffb6d5); /* rosa oscuro */
+}
+
+/* === Trivia === */
+#trivia-container {
+    padding: 30px;
+}
+
+#question-container {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+#options-container button {
+    display: block;
+    margin: 8px auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #ff6f61;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#options-container button:hover {
+    background: #ff856f;
+    transform: scale(1.05);
+}
+
+/* === Confetti canvas === */
+#confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.hidden {
+    display: none;
+}
+
+/* === Responsivo === */
+@media (max-width: 600px) {
+    .group-card {
+        width: 140px;
+        padding: 10px;
+    }
+
+    .group-card img {
+        width: 120px;
+    }
+}

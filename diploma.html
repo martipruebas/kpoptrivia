@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Diploma K-Pop Fan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            text-align: center;
+        }
+        h1 {
+            font-size: 48px;
+            color: #ff6f61;
+        }
+        p {
+            font-size: 24px;
+            margin-top: 20px;
+        }
+        #dashboardBtn {
+            margin-top: 30px;
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            background: #ff6f61;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        #dashboardBtn:hover {
+            background: #ff856f;
+            transform: scale(1.05);
+        }
+        #confetti-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Felicitaciones, <span id="user-name"></span>! 🎉</h1>
+    <p>Has completado la colección de todos los grupos y eres un verdadero fan de K-Pop 💖</p>
+
+    <button id="dashboardBtn">Volver a mi Dashboard</button>
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="js/diploma.js" defer></script>
+</body>
+</html>
